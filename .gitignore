@@ -1,0 +1,6 @@
+.idea/
+out/
+*.iml
+*.jar
+*.mv.db
+*.trace.db
